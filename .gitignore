@@ -1,0 +1,23 @@
+# CMake 构建目录及生成文件
+build*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+CTestTestfile.cmake
+Testing/
+
+# 编译产物
+*.o
+*.a
+*.so
+*.out
+
+# 编辑器与系统临时文件
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+

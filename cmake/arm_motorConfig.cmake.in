@@ -1,0 +1,9 @@
+@PACKAGE_INIT@
+
+# arm_motor 的公开链接接口包含 Threads::Threads。下游仅调用 find_package(arm_motor)
+# 时也必须先创建该导入目标，否则生成阶段会把它误当作 -lThreads::Threads。
+include(CMakeFindDependencyMacro)
+find_dependency(Threads)
+
+include("${CMAKE_CURRENT_LIST_DIR}/arm_motorTargets.cmake")
+check_required_components(arm_motor)
